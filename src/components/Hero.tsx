@@ -22,15 +22,15 @@ export default function Hero() {
             className="max-w-2xl"
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 dark:bg-primary/20 text-primary font-medium text-sm mb-6 border border-primary/10">
-              <Icon icon="mdi:sparkles" className="text-lg" />
-              <span>Pengabdian Masyarakat 2024</span>
+              <img src="/1.png" alt="Logo KKN" className="w-6 h-6" />
+              <span>Kampus Merdeka 2025 - 2026</span>
             </div>
             <h1 className="text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight mb-6 dark:text-white">
               KKN Teknik Informatika UNG
-              <span className="block text-primary mt-2">Mengabdi di Desa Kayubulan</span>
+              <span className="block text-primary mt-2">di Desa Molotabu</span>
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed max-w-xl">
-              Mewujudkan transformasi digital dan pemberdayaan masyarakat melalui inovasi teknologi. Bersama membangun Desa Kayubulan yang lebih maju, cerdas, dan terhubung.
+              Mewujudkan transformasi digital dan pemberdayaan masyarakat melalui inovasi teknologi. Bersama membangun Desa Molotabu yang lebih maju, cerdas, dan terhubung.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a 
@@ -57,8 +57,8 @@ export default function Hero() {
           >
             <div className="relative aspect-square md:aspect-[4/3] lg:aspect-square rounded-[2.5rem] overflow-hidden shadow-2xl border border-gray-100 dark:border-neutral-800">
               <img 
-                src="https://picsum.photos/seed/village/800/800" 
-                alt="Ilustrasi Desa Kayubulan" 
+                src="/pantai.jpg" 
+                alt="Ilustrasi Desa Molotabu>" 
                 className="object-cover w-full h-full hover:scale-105 transition-transform duration-700"
                 referrerPolicy="no-referrer"
               />
@@ -76,7 +76,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Lokasi</p>
-                  <p className="font-display font-bold text-gray-900 dark:text-white">Desa Kayubulan</p>
+                  <p className="font-display font-bold text-gray-900 dark:text-white">Desa Molotabu</p>
                 </div>
               </motion.div>
             </div>

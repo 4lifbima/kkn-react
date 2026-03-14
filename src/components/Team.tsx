@@ -16,7 +16,7 @@ export default function Team() {
           </h2>
 
           <p className="text-gray-500">
-            Mahasiswa Teknik Informatika UNG yang berdedikasi untuk Desa Kayubulan.
+            Mahasiswa Teknik Informatika UNG yang berdedikasi untuk Desa Molotabu.
           </p>
         </div>
 
@@ -32,7 +32,8 @@ export default function Team() {
             >
 
               <img
-                src={`https://ui-avatars.com/api/?name=${member.name}&background=0D8ABC&color=fff`}
+                src={member.img || `https://ui-avatars.com/api/?name=${member.name}&background=0D8ABC&color=fff&size=256`}
+                alt={member.name}
                 className="w-42 h-42 mx-auto rounded-full mb-4"
               />
 

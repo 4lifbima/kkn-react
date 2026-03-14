@@ -11,10 +11,16 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0 flex items-center gap-2">
-            <Icon icon="mdi:school-outline" className="text-primary text-3xl" />
-            <span className="font-display font-bold text-xl tracking-tight dark:text-white">
-              KKN-TI UNG Kel. 2
-            </span>
+            <img src="/diktiberdampak.png" alt="Logo KKN" className="w-8 h-8" />
+            <img src="/ung.png" alt="Logo KKN" className="w-8" />
+            <div className="flex flex-col " >
+            <p className="font-display font-bold text-md tracking-tight dark:text-white">
+              KKN-DESA MOLOTABU
+            </p>
+            <p className="text-sm -mt-1 text-gray-500 dark:text-gray-400">
+              Kecamatan Kabila Bone
+            </p>
+            </div>
           </div>
           
           <div className="hidden md:flex items-center space-x-8">

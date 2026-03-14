@@ -6,10 +6,17 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
-            <Icon icon="mdi:school-outline" className="text-primary text-3xl" />
-            <span className="font-display font-bold text-xl tracking-tight dark:text-white">
-              KKN-TI UNG Kel. 2
-            </span>
+            <img src="/diktiberdampak.png" alt="Logo KKN" className="w-6 h-6" />
+            <img src="/ung.png" alt="Logo KKN" className="w-6 h-6" />
+            <div>
+
+            <p className="font-display font-bold text-md tracking-tight dark:text-white">
+              KKN-DESA MOLOTABU
+            </p>
+            <p className="text-sm -mt-1 text-gray-500 dark:text-gray-400">
+              Kecamatan Kabila Bone
+            </p>
+            </div>
           </div>
           
           <p className="text-gray-500 dark:text-gray-400 text-center md:text-left text-sm font-medium">

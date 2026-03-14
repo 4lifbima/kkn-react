@@ -33,7 +33,7 @@ export default function TeamDetail() {
       if (meta) {
         meta.setAttribute(
           "content",
-          `${member.name} merupakan ${member.role} dalam tim KKN Teknik Informatika UNG di Desa Kayubulan.`
+          `${member.name} merupakan ${member.role} dalam tim KKN Teknik Informatika UNG di Desa Molotabu.`
         );
       }
     }
@@ -178,7 +178,7 @@ export default function TeamDetail() {
 
                 <p className="opacity-90 text-sm leading-relaxed">
                   Bersama membangun inovasi digital dan pemberdayaan masyarakat 
-                  Desa Kayubulan melalui teknologi dan kolaborasi mahasiswa.
+                  Desa Molotabu melalui teknologi dan kolaborasi mahasiswa.
                 </p>
 
               </div>

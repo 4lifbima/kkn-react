@@ -10,7 +10,7 @@ const programs = [
   {
     icon: 'mdi:web',
     title: 'Website Profil Desa',
-    description: 'Pengembangan portal informasi digital untuk mempromosikan potensi dan transparansi informasi Desa Kayubulan.'
+    description: 'Pengembangan portal informasi digital untuk mempromosikan potensi dan transparansi informasi Desa Molotabu.'
   },
   {
     icon: 'mdi:database-search',
@@ -44,7 +44,7 @@ export default function Programs() {
             transition={{ delay: 0.1 }}
             className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
           >
-            Inisiatif utama kami dalam mendorong transformasi digital di Desa Kayubulan.
+            Inisiatif utama kami dalam mendorong transformasi digital di Desa Molotabu.
           </motion.p>
         </div>
 

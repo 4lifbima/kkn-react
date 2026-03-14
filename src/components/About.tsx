@@ -19,7 +19,7 @@ export default function About() {
             Apa yang Kami Lakukan?
           </h2>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-            Misi Kelompok 2 selama KKN di Desa Kayubulan berfokus pada pemberdayaan teknologi dan pengabdian masyarakat. Kami hadir untuk menjembatani kesenjangan digital, memberikan edukasi teknologi yang tepat guna, serta membantu mengoptimalkan potensi desa melalui solusi-solusi inovatif berbasis IT.
+            Misi Kelompok 2 selama KKN di Desa Molotabu berfokus pada pemberdayaan teknologi dan pengabdian masyarakat. Kami hadir untuk menjembatani kesenjangan digital, memberikan edukasi teknologi yang tepat guna, serta membantu mengoptimalkan potensi desa melalui solusi-solusi inovatif berbasis IT.
           </p>
         </motion.div>
       </div>

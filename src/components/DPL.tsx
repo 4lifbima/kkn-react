@@ -50,14 +50,14 @@ export default function DPL() {
               <Icon icon="mdi:star" className="text-lg" />
               <span>Pembimbing Utama</span>
             </div>
-            <h3 className="text-3xl md:text-4xl font-bold mb-3 dark:text-white font-display">
-              Dr. Nama Dosen, M.Kom.
+            <h3 className="text-3xl md:text-3xl font-bold mb-3 dark:text-white font-display">
+              Muchlis Polin, S.Kom., M.Com.
             </h3>
-            <p className="text-primary font-semibold text-lg mb-6">NIP. 19800101 200501 1 001</p>
+            <p className="text-primary font-semibold text-lg mb-6">NIP. 198411222019031004</p>
             <div className="relative">
               <Icon icon="mdi:format-quote-open" className="absolute -top-4 -left-6 text-4xl text-gray-200 dark:text-neutral-800" />
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-8 relative z-10 text-lg italic">
-                "Membimbing dan mengarahkan mahasiswa untuk memberikan kontribusi nyata bagi masyarakat Desa Kayubulan melalui inovasi teknologi yang berkelanjutan dan tepat guna."
+                "Membimbing dan mengarahkan mahasiswa untuk memberikan kontribusi nyata bagi masyarakat Desa Molotabu melalui inovasi teknologi yang berkelanjutan dan tepat guna."
               </p>
             </div>
             
